@@ -1,0 +1,4 @@
+strategy,setting,engines,unplanned_failures,avg_wasted_cycles,total_cost,cost_per_engine
+reactive,-,100,100,0.0,10000000.0,100000.0
+fixed age,125-145,100,4,73.42708333333333,3729800.0,37298.0
+predictive,25-25,100,0,12.72,2254400.0,22544.0
